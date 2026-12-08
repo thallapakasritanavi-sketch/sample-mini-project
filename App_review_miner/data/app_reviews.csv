@@ -1,0 +1,181 @@
+review_id,app_version,stars,review_date,review_text,device
+REV001,3.2.0,3,2026-10-10,The text is too small on my screen.,Android
+REV002,3.2.0,5,2026-09-26,Please add a download option for offline use.,Android
+REV003,3.2.0,1,2026-05-04,The app closes unexpectedly.,Android
+REV004,3.2.0,5,2026-08-09,I love the latest update.,Android
+REV005,3.4.1,2,2026-01-08,Please provide more customization options.,iOS
+REV006,3.2.0,2,2026-07-17,The app closes unexpectedly.,iOS
+REV007,3.3.0,2,2026-07-17,Search results are not accurate.,iOS
+REV008,3.4.1,1,2026-10-20,Login takes too much time.,iOS
+REV009,3.4.0,1,2026-06-13,The design is attractive and user friendly.,iOS
+REV010,3.4.1,1,2026-10-04,The latest version works perfectly.,iOS
+REV011,3.4.0,5,2026-01-19,The app is not compatible with my device.,Android
+REV012,3.2.0,2,2026-11-01,Please provide more customization options.,iOS
+REV013,3.2.0,4,2026-08-09,The app is very useful and easy to use.,iOS
+REV014,3.4.0,2,2026-01-15,Please improve the loading speed.,iOS
+REV015,3.4.0,1,2026-08-21,Please add a fingerprint login option.,Android
+REV016,3.3.0,4,2026-08-03,The latest version works perfectly.,iOS
+REV017,3.3.0,3,2026-01-13,Notifications are not working properly.,Android
+REV018,3.4.0,4,2026-11-20,Please add a download option for offline use.,iOS
+REV019,3.4.0,2,2026-08-20,The app is very useful and easy to use.,iOS
+REV020,3.4.1,2,2026-01-11,The app freezes when I upload a photo.,iOS
+REV021,3.4.0,5,2026-08-02,Please add support for multiple languages.,iOS
+REV022,3.4.1,3,2026-02-11,I want an option to change notification sounds.,Android
+REV023,3.4.1,1,2026-03-21,Please add support for multiple languages.,Android
+REV024,3.3.0,2,2026-10-11,The design is attractive and user friendly.,iOS
+REV025,3.4.1,4,2026-11-04,Please add a chat support option.,iOS
+REV026,3.2.0,1,2026-07-31,Please add a reminder feature.,iOS
+REV027,3.4.0,1,2026-01-12,Videos are buffering continuously.,iOS
+REV028,3.4.1,1,2026-09-17,Customer support is very helpful.,iOS
+REV029,3.2.0,3,2026-09-06,Please add a reminder feature.,Android
+REV030,3.3.0,5,2026-05-29,Please add support for multiple languages.,Android
+REV031,3.4.1,1,2026-06-24,Please add a chat support option.,Android
+REV032,3.4.0,2,2026-06-04,The app takes too long to start.,Android
+REV033,3.2.0,1,2026-02-19,Please add a download option for offline use.,iOS
+REV034,3.3.0,2,2026-11-01,The app is not compatible with my device.,iOS
+REV035,3.4.0,5,2026-09-13,The latest version works perfectly.,iOS
+REV036,3.3.0,3,2026-03-05,I love the latest update.,iOS
+REV037,3.4.0,4,2026-01-08,I am unable to update my profile.,iOS
+REV038,3.3.0,1,2026-08-02,Login takes too much time.,iOS
+REV039,3.3.0,5,2026-02-08,The app crashes whenever I open the profile page.,Android
+REV040,3.2.0,2,2026-10-31,The app crashes whenever I open the profile page.,Android
+REV041,3.4.0,1,2026-11-20,I want an option to change notification sounds.,Android
+REV042,3.4.1,2,2025-12-29,Notifications are not working properly.,Android
+REV043,3.4.1,2,2026-02-17,The app is excellent for daily use.,iOS
+REV044,3.3.0,1,2026-05-12,Please add a feature to export reports.,Android
+REV045,3.4.0,4,2026-04-30,I am unable to update my profile.,iOS
+REV046,3.2.0,1,2026-11-09,Please improve the loading speed.,iOS
+REV047,3.2.0,2,2026-06-16,The app is excellent for daily use.,Android
+REV048,3.4.1,2,2026-03-07,I love the latest update.,iOS
+REV049,3.4.1,2,2026-07-17,The payment page shows an error.,Android
+REV050,3.2.0,1,2026-02-28,Please improve the loading speed.,Android
+REV051,3.3.0,4,2026-08-07,The app is very useful and easy to use.,iOS
+REV052,3.4.1,1,2026-08-19,I cannot reset my password.,Android
+REV053,3.4.1,3,2026-12-05,The app freezes when I upload a photo.,iOS
+REV054,3.4.1,2,2026-05-04,The app interface looks clean and simple.,Android
+REV055,3.2.0,5,2026-08-17,The app interface looks clean and simple.,Android
+REV056,3.2.0,1,2026-06-29,The app is excellent for daily use.,iOS
+REV057,3.3.0,1,2026-03-10,Please add a reminder feature.,Android
+REV058,3.2.0,5,2026-09-02,The design is attractive and user friendly.,Android
+REV059,3.4.1,1,2026-08-08,I am unable to update my profile.,Android
+REV060,3.2.0,5,2026-02-05,The app closes unexpectedly.,Android
+REV061,3.4.0,3,2026-01-04,Customer support is very helpful.,Android
+REV062,3.3.0,3,2026-06-29,I am unable to update my profile.,iOS
+REV063,3.4.0,4,2025-12-28,Please add support for multiple languages.,iOS
+REV064,3.2.0,4,2026-10-30,The app takes too long to start.,Android
+REV065,3.3.0,5,2026-03-06,The app is very useful and easy to use.,iOS
+REV066,3.2.0,2,2026-06-11,Please add support for multiple languages.,iOS
+REV067,3.4.1,5,2026-09-17,The app interface looks clean and simple.,iOS
+REV068,3.2.0,5,2026-01-06,Please add a chat support option.,iOS
+REV069,3.2.0,2,2026-01-01,The app takes too long to start.,iOS
+REV070,3.3.0,3,2026-10-13,Login takes too much time.,iOS
+REV071,3.4.0,2,2026-08-21,Please add a chat support option.,iOS
+REV072,3.4.0,1,2026-03-31,Please add a reminder feature.,Android
+REV073,3.4.0,1,2026-05-04,The text is too small on my screen.,Android
+REV074,3.4.0,2,2026-10-01,Search results are not accurate.,iOS
+REV075,3.4.1,5,2025-12-10,The latest version works perfectly.,Android
+REV076,3.3.0,5,2026-10-29,Login takes too much time.,Android
+REV077,3.3.0,4,2026-05-31,The app is not compatible with my device.,Android
+REV078,3.4.0,1,2026-07-02,Please add a dark mode feature.,iOS
+REV079,3.3.0,1,2025-12-22,I love the latest update.,iOS
+REV080,3.4.1,5,2026-02-23,Videos are buffering continuously.,Android
+REV081,3.3.0,2,2026-08-07,The app takes too long to start.,iOS
+REV082,3.4.0,4,2026-09-06,The app crashes whenever I open the profile page.,Android
+REV083,3.2.0,4,2026-09-16,Notifications are not working properly.,Android
+REV084,3.3.0,2,2026-04-10,The design is attractive and user friendly.,iOS
+REV085,3.3.0,2,2026-07-03,Please add a fingerprint login option.,Android
+REV086,3.4.1,3,2026-08-30,I am unable to update my profile.,iOS
+REV087,3.4.0,3,2026-11-01,The design is attractive and user friendly.,iOS
+REV088,3.4.0,1,2026-03-07,I am unable to update my profile.,Android
+REV089,3.3.0,5,2026-07-26,I want an option to change notification sounds.,iOS
+REV090,3.4.1,3,2026-10-12,Please add a dark mode feature.,iOS
+REV091,3.2.0,4,2026-01-30,Customer support is very helpful.,Android
+REV092,3.4.1,1,2026-11-14,Notifications are not working properly.,Android
+REV093,3.2.0,3,2026-04-30,Please add a fingerprint login option.,iOS
+REV094,3.4.0,5,2026-10-04,I am unable to update my profile.,iOS
+REV095,3.4.0,4,2026-05-11,I am unable to update my profile.,iOS
+REV096,3.3.0,4,2026-10-02,The latest version works perfectly.,iOS
+REV097,3.4.0,4,2026-09-08,I am unable to update my profile.,Android
+REV098,3.3.0,4,2026-07-13,The app interface looks clean and simple.,iOS
+REV099,3.4.1,2,2026-04-24,Please improve the loading speed.,iOS
+REV100,3.2.0,3,2026-09-11,Please add a feature to export reports.,iOS
+REV101,3.4.0,2,2026-08-08,The app is very useful and easy to use.,Android
+REV102,3.2.0,2,2026-11-24,Please add support for multiple languages.,iOS
+REV103,3.4.1,4,2026-10-30,Please add a chat support option.,Android
+REV104,3.4.1,4,2025-12-15,Please provide more customization options.,iOS
+REV105,3.2.0,1,2026-09-22,Please add a download option for offline use.,iOS
+REV106,3.4.1,1,2026-09-07,Please add a download option for offline use.,Android
+REV107,3.4.1,2,2026-10-05,The app takes too long to start.,iOS
+REV108,3.4.0,4,2026-03-10,I am unable to update my profile.,iOS
+REV109,3.4.1,2,2026-03-01,The app is not compatible with my device.,iOS
+REV110,3.3.0,3,2026-07-27,Please improve the loading speed.,iOS
+REV111,3.4.0,4,2026-08-06,The text is too small on my screen.,Android
+REV112,3.3.0,3,2026-07-13,Please provide more customization options.,iOS
+REV113,3.2.0,2,2026-03-05,Search results are not accurate.,Android
+REV114,3.3.0,2,2026-05-24,Please add a download option for offline use.,Android
+REV115,3.4.0,5,2026-05-12,Customer support is very helpful.,iOS
+REV116,3.3.0,4,2026-11-05,Customer support is very helpful.,iOS
+REV117,3.2.0,5,2026-02-10,I want an option to change notification sounds.,iOS
+REV118,3.4.0,3,2026-12-03,I cannot reset my password.,iOS
+REV119,3.3.0,4,2026-05-06,The design is attractive and user friendly.,Android
+REV120,3.4.1,1,2026-04-27,Notifications are not working properly.,iOS
+REV121,3.4.1,2,2025-12-29,Search results are not accurate.,iOS
+REV122,3.2.0,4,2026-10-02,The app takes too long to start.,Android
+REV123,3.4.1,2,2026-01-11,The app is very useful and easy to use.,iOS
+REV124,3.4.0,4,2026-11-11,The payment page shows an error.,iOS
+REV125,3.4.0,3,2026-04-18,I love the latest update.,iOS
+REV126,3.4.0,1,2026-05-05,Notifications are not working properly.,iOS
+REV127,3.2.0,3,2026-03-05,The app crashes whenever I open the profile page.,Android
+REV128,3.2.0,1,2026-11-01,The text is too small on my screen.,Android
+REV129,3.3.0,2,2026-11-26,I love the latest update.,Android
+REV130,3.2.0,5,2025-12-29,I cannot reset my password.,Android
+REV131,3.4.0,3,2025-12-13,Please improve the loading speed.,Android
+REV132,3.2.0,2,2026-01-30,Please add a chat support option.,iOS
+REV133,3.2.0,3,2026-02-13,Login takes too much time.,iOS
+REV134,3.2.0,5,2026-08-27,The app freezes when I upload a photo.,Android
+REV135,3.4.0,5,2025-12-15,Login takes too much time.,Android
+REV136,3.2.0,3,2026-02-20,Please add a feature to export reports.,iOS
+REV137,3.2.0,5,2026-05-31,I am unable to update my profile.,iOS
+REV138,3.4.1,1,2026-05-05,The app crashes whenever I open the profile page.,iOS
+REV139,3.4.1,2,2026-01-15,Please add a fingerprint login option.,iOS
+REV140,3.4.0,5,2026-03-14,The payment page shows an error.,iOS
+REV141,3.4.0,3,2026-04-27,Please improve the loading speed.,Android
+REV142,3.4.0,4,2026-10-23,The app is not compatible with my device.,Android
+REV143,3.4.1,3,2026-04-13,Videos are buffering continuously.,Android
+REV144,3.3.0,4,2026-06-23,I cannot reset my password.,Android
+REV145,3.4.0,3,2026-07-27,Please add a fingerprint login option.,iOS
+REV146,3.3.0,1,2026-12-01,The latest version works perfectly.,Android
+REV147,3.4.1,5,2026-05-12,The app is excellent for daily use.,Android
+REV148,3.4.1,4,2026-04-07,Please provide more customization options.,Android
+REV149,3.3.0,4,2026-07-09,The app is very useful and easy to use.,Android
+REV150,3.4.0,4,2026-01-01,The app interface looks clean and simple.,iOS
+REV151,3.4.0,3,2026-02-28,Customer support is very helpful.,iOS
+REV152,3.4.0,2,2026-07-03,Notifications are not working properly.,Android
+REV153,3.4.0,1,2026-08-30,The app is excellent for daily use.,Android
+REV154,3.4.1,3,2026-08-18,I love the latest update.,iOS
+REV155,3.4.0,2,2026-08-29,Login takes too much time.,iOS
+REV156,3.2.0,5,2026-07-05,The payment page shows an error.,Android
+REV157,3.2.0,5,2026-11-13,Notifications are not working properly.,iOS
+REV158,3.4.1,1,2026-10-03,Please provide more customization options.,Android
+REV159,3.4.1,4,2026-07-14,The app closes unexpectedly.,iOS
+REV160,3.2.0,3,2026-09-03,Search results are not accurate.,iOS
+REV161,3.4.1,4,2026-11-03,Login takes too much time.,Android
+REV162,3.2.0,2,2026-01-18,The app closes unexpectedly.,Android
+REV163,3.4.0,1,2026-02-21,Please add a feature to export reports.,Android
+REV164,3.4.1,5,2026-02-24,Login takes too much time.,Android
+REV165,3.4.1,4,2026-03-14,Videos are buffering continuously.,iOS
+REV166,3.4.1,3,2026-02-08,The app interface looks clean and simple.,Android
+REV167,3.3.0,2,2026-10-17,Please add a chat support option.,iOS
+REV168,3.3.0,2,2026-10-26,I am unable to update my profile.,Android
+REV169,3.3.0,1,2026-10-29,The latest version works perfectly.,iOS
+REV170,3.4.1,3,2025-12-19,Please improve the loading speed.,Android
+REV171,3.4.0,4,2026-07-12,Please add a download option for offline use.,Android
+REV172,3.4.0,5,2026-08-09,I am unable to update my profile.,Android
+REV173,3.3.0,2,2026-10-09,Customer support is very helpful.,iOS
+REV174,3.2.0,1,2026-09-25,The app is not compatible with my device.,Android
+REV175,3.4.0,4,2026-07-02,Please add a feature to export reports.,Android
+REV176,3.4.0,4,2025-12-19,Please improve the loading speed.,iOS
+REV177,3.4.1,4,2026-03-05,Please add a reminder feature.,Android
+REV178,3.4.1,3,2026-11-16,Please add a chat support option.,iOS
+REV179,3.3.0,5,2026-10-21,The app crashes whenever I open the profile page.,Android
+REV180,3.4.0,5,2025-12-27,Videos are buffering continuously.,Android
